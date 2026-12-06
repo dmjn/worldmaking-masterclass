@@ -1,4 +1,4 @@
-# Worldmaking: Four-Hour Masterclass
+# Worldmaking: Masterclass
 
 Interactive presentation by Damjan Jovanovic, Studio Lifeforms. Open `index.html`, or visit the GitHub Pages address of this repository.
 
